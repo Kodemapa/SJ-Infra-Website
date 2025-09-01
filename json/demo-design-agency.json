@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "title": "Crafto - The Multipurpose HTML5 Template",
+    "charset": "utf-8",
+    "author": "ThemeZaa",
+    "viewport": "width=device-width,initial-scale=1.0",
+    "description": "Elevate your online presence with Crafto - a modern, versatile, multipurpose Bootstrap 5 responsive HTML5, SCSS template using highly creative 52+ ready demos.",
+    "favicon": "images/favicon.png",
+    "apple_touch_icons": [
+      {"size": "57x57", "href": "images/apple-touch-icon-57x57.png"},
+      {"size": "72x72", "href": "images/apple-touch-icon-72x72.png"},
+      {"size": "114x114", "href": "images/apple-touch-icon-114x114.png"}
+    ],
+    "stylesheets": [
+      "css/vendors.min.css",
+      "css/icon.min.css",
+      "css/style.css",
+      "css/responsive.css",
+      "demos/design-agency/design-agency.css"
+    ]
+  },
+  "main_content": [
+    {
+      "section": "hero",
+      "particles": true,
+      "images": [
+        "https://via.placeholder.com/150x175",
+        "https://via.placeholder.com/325x180",
+        "https://via.placeholder.com/626x426"
+      ],
+      "headline": "Branding and design agency",
+      "description": "Our long experience and design sagacity help us spot essential things while selecting a design that business owners often miss.",
+      "cta": "Let's talk - Send a message"
+    },
+    {
+      "section": "creative",
+      "sliding_text": "creative",
+      "headline": "We create fantastic brand and identities."
+    },
+    {
+      "section": "process_steps",
+      "steps": [
+        {
+          "number": "01",
+          "title": "Web design",
+          "description": "We create compelling web designs which are the right fit for your target groups."
+        },
+        {
+          "number": "02",
+          "title": "Web development",
+          "description": "We create compelling web designs which are the right fit for your target groups."
+        },
+        {
+          "number": "03",
+          "title": "eCommerce solutions",
+          "description": "We create compelling web designs which are the right fit for your target groups."
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "logo": "images/demo-design-agency-footer-logo-black.png",
+    "description": [
+      "Crafto is a global design studio.",
+      "We create design and brands that help companies grow."
+    ],
+    "links": [
+      {"name": "Agency", "href": "demo-design-agency-about.html"},
+      {"name": "Projects", "href": "demo-design-agency-work.html"},
+      {"name": "Expertise", "href": "demo-design-agency-expertise.html"},
+      {"name": "Contact", "href": "demo-design-agency-contact.html"}
+    ],
+    "social": [
+      {"name": "Facebook", "href": "https://www.facebook.com/"},
+      {"name": "Dribbble", "href": "http://www.dribbble.com"},
+      {"name": "Behance", "href": "http://www.behance.com/"},
+      {"name": "Linkedin", "href": "http://www.linkedin.com"}
+    ],
+    "locations": ["LDN", "NYC", "SYD", "DXB", "SGP", "AHM"],
+    "copyright": "© 2024 Crafto. The design agency"
+  },
+  "scripts": [
+    "js/jquery.js",
+    "js/vendors.min.js",
+    "js/main.js"
+  ]
+}

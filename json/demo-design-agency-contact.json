@@ -1,0 +1,120 @@
+{
+  "meta": {
+    "title": "Crafto - The Multipurpose HTML5 Template",
+    "charset": "utf-8",
+    "author": "ThemeZaa",
+    "viewport": "width=device-width,initial-scale=1.0",
+    "description": "Elevate your online presence with Crafto - a modern, versatile, multipurpose Bootstrap 5 responsive HTML5, SCSS template using highly creative 52+ ready demos.",
+    "favicon": "images/favicon.png",
+    "apple_touch_icons": [
+      {"size": "57x57", "href": "images/apple-touch-icon-57x57.png"},
+      {"size": "72x72", "href": "images/apple-touch-icon-72x72.png"},
+      {"size": "114x114", "href": "images/apple-touch-icon-114x114.png"}
+    ],
+    "stylesheets": [
+      "css/vendors.min.css",
+      "css/icon.min.css",
+      "css/style.css",
+      "css/responsive.css",
+      "demos/design-agency/design-agency.css"
+    ]
+  },
+  "navigation": {
+    "logo": "images/demo-design-agency-logo-black.png",
+    "menu": [
+      {"name": "Home", "href": "demo-design-agency.html"},
+      {"name": "Agency", "href": "demo-design-agency-about.html"},
+      {"name": "Work", "href": "demo-design-agency-work.html"},
+      {"name": "Expertise", "href": "demo-design-agency-expertise.html"},
+      {"name": "Contact", "href": "demo-design-agency-contact.html"}
+    ],
+    "cta": {"text": "Get a quote", "href": "demo-design-agency-contact.html#quote"}
+  },
+  "page_title": {
+    "main": "contact",
+    "subtitle": "We're here to here answer any question you may have.Let us help you get your project started.",
+    "background_image": "images/demo-design-agency-vertical-line-bg.svg",
+    "side_image": "https://via.placeholder.com/325x180"
+  },
+  "contacts": [
+    {"type": "questions", "label": "Have questions?", "email": "help@crafto.com"},
+    {"type": "careers", "label": "Join our team?", "email": "careers@crafto.com"},
+    {"type": "business", "label": "Business inquiries?", "email": "hello@crafto.com"}
+  ],
+  "offices": [
+    {
+      "tab": "ldn",
+      "name": "Crafto - London",
+      "image": "https://via.placeholder.com/600x410",
+      "address": "27 Sondanella, Eden walk, Orchard view, London, UK",
+      "email": "info@yourdomain.com",
+      "phone": "123 456 7890",
+      "map": "https://maps.google.com/maps?ll=-37.805688,144.962312&z=17&t=m&hl=en-US&gl=IN&mapclient=embed&cid=13153204942596594449"
+    },
+    {
+      "tab": "nyc",
+      "name": "Crafto - New York",
+      "image": "https://via.placeholder.com/600x410",
+      "address": "27 Eden walk eden centre, Orchard view, New York, USA",
+      "email": "info@yourdomain.com",
+      "phone": "123 456 7890",
+      "map": "https://maps.google.com/maps?ll=-37.805688,144.962312&z=17&t=m&hl=en-US&gl=IN&mapclient=embed&cid=13153204942596594449"
+    },
+    {
+      "tab": "syd",
+      "name": "Crafto - Sydney",
+      "image": "https://via.placeholder.com/600x410",
+      "address": "Penguin street, 22 Valley road, Sydney, Australia",
+      "email": "info@yourdomain.com",
+      "phone": "123 456 7890",
+      "map": "https://maps.google.com/maps?ll=-37.805688,144.962312&z=17&t=m&hl=en-US&gl=IN&mapclient=embed&cid=13153204942596594449"
+    },
+    {
+      "tab": "dxb",
+      "name": "Crafto - Dubai",
+      "image": "https://via.placeholder.com/600x410",
+      "address": "701 Sondanella, 24th Floor, Dubai, Emirates",
+      "email": "info@yourdomain.com",
+      "phone": "123 456 7890",
+      "map": "https://maps.google.com/maps?ll=-37.805688,144.962312&z=17&t=m&hl=en-US&gl=IN&mapclient=embed&cid=13153204942596594449"
+    }
+  ],
+  "form": {
+    "action": "email-templates/contact-form.php",
+    "fields": [
+      {"name": "name", "label": "Your good name*", "type": "text", "placeholder": "What's your good name?", "required": true},
+      {"name": "email", "label": "Your email address*", "type": "email", "placeholder": "Enter your email address", "required": true},
+      {"name": "phone", "label": "Your phone number*", "type": "tel", "placeholder": "Enter your phone number", "required": true},
+      {"name": "subject", "label": "Your subject", "type": "text", "placeholder": "How can we help you?", "required": false},
+      {"name": "comment", "label": "Your message", "type": "textarea", "placeholder": "Describe about your message", "required": false}
+    ],
+    "privacy": "We are committed to protecting your privacy. We will never collect information about you without your explicit consent.",
+    "submit_text": "Send message"
+  },
+  "footer": {
+    "logo": "images/demo-design-agency-footer-logo-black.png",
+    "description": [
+      "Crafto is a global design studio.",
+      "We create design and brands that help companies grow."
+    ],
+    "links": [
+      {"name": "Agency", "href": "demo-design-agency-about.html"},
+      {"name": "Projects", "href": "demo-design-agency-work.html"},
+      {"name": "Expertise", "href": "demo-design-agency-expertise.html"},
+      {"name": "Contact", "href": "demo-design-agency-contact.html"}
+    ],
+    "social": [
+      {"name": "Facebook", "href": "https://www.facebook.com/"},
+      {"name": "Dribbble", "href": "http://www.dribbble.com"},
+      {"name": "Behance", "href": "http://www.behance.com/"},
+      {"name": "Linkedin", "href": "http://www.linkedin.com"}
+    ],
+    "locations": ["LDN", "NYC", "SYD", "DXB", "SGP", "AHM"],
+    "copyright": "© 2024 Crafto. The design agency"
+  },
+  "scripts": [
+    "js/jquery.js",
+    "js/vendors.min.js",
+    "js/main.js"
+  ]
+}

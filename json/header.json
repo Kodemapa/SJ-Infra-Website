@@ -1,0 +1,14 @@
+{
+  "logo": "images/demo-design-agency-logo-black.png",
+  "menu": [
+    {"name": "Home", "href": "demo-design-agency.html"},
+    {"name": "Agency", "href": "demo-design-agency-about.html"},
+    {"name": "Work", "href": "demo-design-agency-work.html"},
+    {"name": "Expertise", "href": "demo-design-agency-expertise.html"},
+    {"name": "Contact", "href": "demo-design-agency-contact.html"}
+  ],
+  "cta": {
+    "text": "Get a quote",
+    "href": "demo-design-agency-contact.html#quote"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "meta": {
+    "title": "Crafto - The Multipurpose HTML5 Template",
+    "charset": "utf-8",
+    "author": "ThemeZaa",
+    "viewport": "width=device-width,initial-scale=1.0",
+    "description": "Elevate your online presence with Crafto - a modern, versatile, multipurpose Bootstrap 5 responsive HTML5, SCSS template using highly creative 52+ ready demos.",
+    "favicon": "images/favicon.png",
+    "apple_touch_icons": [
+      {"size": "57x57", "href": "images/apple-touch-icon-57x57.png"},
+      {"size": "72x72", "href": "images/apple-touch-icon-72x72.png"},
+      {"size": "114x114", "href": "images/apple-touch-icon-114x114.png"}
+    ],
+    "stylesheets": [
+      "css/vendors.min.css",
+      "css/icon.min.css",
+      "css/style.css",
+      "css/responsive.css",
+      "demos/design-agency/design-agency.css"
+    ]
+  },
+  "page_title": {
+    "main": "Work",
+    "subtitle": "Our skilled developers and designers make sure to deliver tried-tested efficient, scalable, and robust designs.",
+    "image": "https://via.placeholder.com/325x180"
+  },
+  "portfolio": [
+    {
+      "title": "Pixflow",
+      "image": "https://via.placeholder.com/750x750",
+      "link": "demo-design-agency-single-project-simple.html",
+      "classes": "grid-item grid-item-double selected digital transition-inner-all"
+    },
+    {
+      "title": "Skoda",
+      "image": "https://via.placeholder.com/750x365",
+      "link": "demo-design-agency-single-project-simple.html",
+      "classes": "grid-item grid-item-double web digital transition-inner-all"
+    },
+    {
+      "title": "Tailoring",
+      "image": "https://via.placeholder.com/750x750",
+      "link": "demo-design-agency-single-project-simple.html",
+      "classes": "grid-item selected branding transition-inner-all"
+    },
+    {
+      "title": "Daimler",
+      "image": "https://via.placeholder.com/750x750",
+      "link": "demo-design-agency-single-project-simple.html",
+      "classes": "grid-item selected digital transition-inner-all"
+    },
+    {
+      "title": "Potato",
+      "image": "https://via.placeholder.com/750x375",
+      "link": "demo-design-agency-single-project-simple.html",
+      "classes": "grid-item grid-item-double web branding transition-inner-all"
+    },
+    {
+      "title": "Harddot",
+      "image": "https://via.placeholder.com/750x375",
+      "link": "demo-design-agency-single-project-simple.html",
+      "classes": "grid-item grid-item-double web branding transition-inner-all"
+    },
+    {
+      "title": "Cortifiel",
+      "image": "https://via.placeholder.com/750x750",
+      "link": "demo-design-agency-single-project-simple.html",
+      "classes": "grid-item grid-item-double web branding transition-inner-all"
+    },
+    {
+      "title": "Violator",
+      "image": "https://via.placeholder.com/750x750",
+      "link": "demo-design-agency-single-project-simple.html",
+      "classes": "grid-item grid-item-double web branding transition-inner-all"
+    }
+  ],
+  "footer": {
+    "logo": "images/demo-design-agency-footer-logo-black.png",
+    "description": [
+      "Crafto is a global design studio.",
+      "We create design and brands that help companies grow."
+    ],
+    "links": [
+      {"name": "Agency", "href": "demo-design-agency-about.html"},
+      {"name": "Projects", "href": "demo-design-agency-work.html"},
+      {"name": "Expertise", "href": "demo-design-agency-expertise.html"},
+      {"name": "Contact", "href": "demo-design-agency-contact.html"}
+    ],
+    "social": [
+      {"name": "Facebook", "href": "https://www.facebook.com/"},
+      {"name": "Dribbble", "href": "http://www.dribbble.com"},
+      {"name": "Behance", "href": "http://www.behance.com/"},
+      {"name": "Linkedin", "href": "http://www.linkedin.com"}
+    ],
+    "locations": ["LDN", "NYC", "SYD", "DXB", "SGP", "AHM"],
+    "copyright": "© 2024 Crafto. The design agency"
+  },
+  "scripts": [
+    "js/jquery.js",
+    "js/vendors.min.js",
+    "js/main.js"
+  ]
+}

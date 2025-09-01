@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "title": "Crafto - The Multipurpose HTML5 Template",
+    "charset": "utf-8",
+    "author": "ThemeZaa",
+    "viewport": "width=device-width,initial-scale=1.0",
+    "description": "Elevate your online presence with Crafto - a modern, versatile, multipurpose Bootstrap 5 responsive HTML5, SCSS template using highly creative 52+ ready demos.",
+    "favicon": "images/favicon.png",
+    "apple_touch_icons": [
+      {"size": "57x57", "href": "images/apple-touch-icon-57x57.png"},
+      {"size": "72x72", "href": "images/apple-touch-icon-72x72.png"},
+      {"size": "114x114", "href": "images/apple-touch-icon-114x114.png"}
+    ],
+    "stylesheets": [
+      "css/vendors.min.css",
+      "css/icon.min.css",
+      "css/style.css",
+      "css/responsive.css",
+      "demos/design-agency/design-agency.css"
+    ]
+  },
+  "navigation": {
+    "logo": "images/demo-design-agency-logo-black.png",
+    "menu": [
+      {"name": "Home", "href": "demo-design-agency.html"},
+      {"name": "Agency", "href": "demo-design-agency-about.html"},
+      {"name": "Work", "href": "demo-design-agency-work.html"},
+      {"name": "Expertise", "href": "demo-design-agency-expertise.html"},
+      {"name": "Contact", "href": "demo-design-agency-contact.html"}
+    ],
+    "cta": {"text": "Get a quote", "href": "demo-design-agency-contact.html"}
+  },
+  "project": {
+    "title": "Pagerie e-Store",
+    "subtitle": "The smart bottle features technology keeps connected.",
+    "logo": "https://via.placeholder.com/375x115",
+    "share": [
+      {"platform": "facebook", "url": "https://www.facebook.com"},
+      {"platform": "twitter", "url": "https://www.twitter.com"},
+      {"platform": "linkedin", "url": "https://www.linkedin.com"},
+      {"platform": "pinterest", "url": "https://www.pinterest.com"}
+    ],
+    "cta": {"text": "www.Pageriestore.com", "url": "#"}
+  },
+  "background_image": "https://via.placeholder.com/1920x850",
+  "details": [
+    {"label": "Awards", "value": "Best packaging"},
+    {"label": "Industry", "value": "Lifestyle"},
+    {"label": "Services", "value": "Product design"},
+    {"label": "Country", "value": "Indonesia"}
+  ],
+  "gallery": [
+    "https://via.placeholder.com/1190x600",
+    "https://via.placeholder.com/1190x600",
+    "https://via.placeholder.com/1190x570",
+    "https://via.placeholder.com/580x700",
+    "https://via.placeholder.com/580x700",
+    "https://via.placeholder.com/1190x650",
+    "https://via.placeholder.com/1190x655"
+  ],
+  "footer": {
+    "logo": "images/demo-design-agency-footer-logo-black.png",
+    "description": [
+      "Crafto is a global design studio.",
+      "We create design and brands that help companies grow."
+    ],
+    "links": [
+      {"name": "Agency", "href": "demo-design-agency-about.html"},
+      {"name": "Projects", "href": "demo-design-agency-work.html"},
+      {"name": "Expertise", "href": "demo-design-agency-expertise.html"},
+      {"name": "Contact", "href": "demo-design-agency-contact.html"}
+    ],
+    "social": [
+      {"name": "Facebook", "href": "https://www.facebook.com/"},
+      {"name": "Dribbble", "href": "http://www.dribbble.com"},
+      {"name": "Behance", "href": "http://www.behance.com/"},
+      {"name": "Linkedin", "href": "http://www.linkedin.com"}
+    ],
+    "locations": ["LDN", "NYC", "SYD", "DXB", "SGP", "AHM"],
+    "copyright": "© 2024 Crafto. The design agency"
+  },
+  "scripts": [
+    "js/jquery.js",
+    "js/vendors.min.js",
+    "js/main.js"
+  ]
+}
