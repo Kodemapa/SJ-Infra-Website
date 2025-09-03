@@ -1,0 +1,32 @@
+{
+  "brand": {
+    "logo": {
+      "src": "images/demo-design-agency-logo-black.png",
+      "src2x": "images/demo-design-agency-logo-black@2x.png",
+      "alt": "default-logo"
+    },
+    "altLogo": {
+      "src": "images/demo-design-agency-logo-black.png",
+      "src2x": "images/demo-design-agency-logo-black@2x.png",
+      "alt": "alt-logo"
+    },
+    "mobileLogo": {
+      "src": "images/demo-design-agency-logo-black.png",
+      "src2x": "images/demo-design-agency-logo-black@2x.png",
+      "alt": "mobile-logo"
+    },
+    "link": "demo-design-agency.html"
+  },
+  "nav": [
+    { "label": "Home", "href": "index.html" },
+    { "label": "Agency", "href": "about.html" },
+    { "label": "Work", "href": "work.html" },
+    { "label": "Expertise", "href": "expertise.html" },
+    { "label": "Contact", "href": "contact.html" }
+  ],
+  "cta": {
+    "label": "Get a quote",
+    "href": "contact.html",
+    "icon": "fa-solid fa-arrow-right"
+  }
+}

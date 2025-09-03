@@ -1,0 +1,97 @@
+{
+  "title": "Crafto - The Multipurpose HTML5 Template",
+  "meta": {
+    "charset": "utf-8",
+    "http-equiv": "X-UA-Compatible",
+    "author": "ThemeZaa",
+    "viewport": "width=device-width,initial-scale=1.0",
+    "description": "Elevate your online presence with Crafto - a modern, versatile, multipurpose Bootstrap 5 responsive HTML5, SCSS template using highly creative 52+ ready demos."
+  },
+  "favicon": "images/favicon.png",
+  "apple_touch_icons": [
+    "images/apple-touch-icon-57x57.png",
+    "images/apple-touch-icon-72x72.png",
+    "images/apple-touch-icon-114x114.png"
+  ],
+  "stylesheets": [
+    "css/vendors.min.css",
+    "css/icon.min.css",
+    "css/style.css",
+    "css/responsive.css",
+    "demos/design-agency/design-agency.css"
+  ],
+  "header": {
+    "nav": {
+      "brand_logo": "images/demo-design-agency-logo-black.png",
+      "brand_logo_2x": "images/demo-design-agency-logo-black@2x.png",
+      "links": [
+        {"name": "Home", "href": "index.html"},
+        {"name": "Agency", "href": "about.html"},
+        {"name": "Work", "href": "work.html"},
+        {"name": "Expertise", "href": "expertise.html"},
+        {"name": "Contact", "href": "contact.html"}
+      ],
+      "cta": {
+        "text": "Get a quote",
+        "href": "contact.html"
+      }
+    }
+  },
+  "page_title": {
+    "main": "About",
+    "headline": "We are committed to deliver unique digital media solutions from design to eCommerce solutions for our clients.",
+    "image": "https://via.placeholder.com/325x180"
+  },
+  "trusted_agency": {
+    "headline": "Trusted agency"
+  },
+  "process_steps": [
+    {"number": "01", "title": "We drive positive change.", "desc": "With over 12 years of experience we have been constantly providing web solutions which is best experience."},
+    {"number": "02", "title": "We are rational together.", "desc": "With over 12 years of experience we have been constantly providing web solutions which is best experience."}
+  ],
+  "counters": [
+    {"desc": "Successfully finished projects with creativity.", "value": 660, "suffix": "+"},
+    {"desc": "Users on marketplaces we've created in 2023.", "value": 8500, "suffix": "+"},
+    {"desc": "Monthly visitors on our e-Commerce platform.", "value": 6834, "suffix": "+"}
+  ],
+  "talent_section": {
+    "headline": "Highly talented world-class designers and visualiser.",
+    "desc1": "We are excited for our work and how it positively impacts clients. With over 12 years of experience we have been constantly providing excellent web solutions is best in-class experience.",
+    "desc2": "We strive to develop real-world web solutions that are ideal for small to large projects with bespoke project requirements. We create compelling web designs, which are the right-fit for your target."
+  },
+  "team": [
+    {"name": "Jeremy dupont", "role": "Designer", "img": "https://via.placeholder.com/600x740", "social": [{"platform": "linkedin", "url": "https://www.instagram.com/"}]},
+    {"name": "Jessica dover", "role": "Director", "img": "https://via.placeholder.com/600x740", "social": [{"platform": "twitter", "url": "https://www.twitter.com/"}]},
+    {"name": "Matthew taylor", "role": "Manager", "img": "https://via.placeholder.com/600x740", "social": [{"platform": "facebook", "url": "https://www.facebook.com/"}]}
+  ],
+  "clients": [
+    {"img": "images/logo-pingdom-dark-gray.svg"},
+    {"img": "images/logo-invision-dark-gray.svg"},
+    {"img": "images/logo-walmart-dark-gray.svg"},
+    {"img": "images/logo-netflix-dark-gray.svg"},
+    {"img": "images/logo-paypal-dark-gray.svg"},
+    {"img": "images/logo-logitech-dark-gray.svg"},
+    {"img": "images/logo-monday-dark-gray.svg"},
+    {"img": "images/logo-google-dark-gray.svg"}
+  ],
+  "footer": {
+    "logo": "images/demo-design-agency-footer-logo-black.png",
+    "logo_2x": "images/demo-design-agency-footer-logo-black@2x.png",
+    "about": "Crafto is a global design studio.",
+    "about2": "We create design and brands that help companies grow.",
+    "links": [
+      {"name": "Agency", "href": "about.html"},
+      {"name": "Projects", "href": "work.html"},
+      {"name": "Expertise", "href": "expertise.html"},
+      {"name": "Contact", "href": "contact.html"}
+    ],
+    "social": [
+      {"name": "Facebook", "href": "https://www.facebook.com/"},
+      {"name": "Dribbble", "href": "http://www.dribbble.com"},
+      {"name": "Behance", "href": "http://www.behance.com/"},
+      {"name": "Linkedin", "href": "http://www.linkedin.com"}
+    ],
+    "locations": ["LDN", "NYC", "SYD", "DXB", "SGP", "AHM"],
+    "copyright": "© 2024 Crafto. The design agency"
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "mainContent": {
+    "heroSection": {
+      "backgroundImage": "images/demo-design-agency-vertical-line-bg.svg",
+      "particles": {
+        "id": "particles-style-01",
+        "options": {"particles":{"number":{"value":15,"density":{"enable":true,"value_area":1843.9238699953512}},"color":{"value":"#ffffff"},"shape":{"type":"circle","stroke":{"width":0,"color":"#000000"},"polygon":{"nb_sides":5},"image":{"src":"img/github.svg","width":100,"height":100}},"opacity":{"value":0,"random":false,"anim":{"enable":false,"speed":0.8932849335314796,"opacity_min":0.1,"sync":false}},"size":{"value":4.008530152163807,"random":true,"anim":{"enable":false,"speed":40,"size_min":0.1,"sync":false}},"line_linked":{"enable":false,"distance":2000,"color":"#ffffff","opacity":0.9620472365193137,"width":4.489553770423464},"move":{"enable":true,"speed":6,"direction":"none","random":false,"straight":false,"out_mode":"out","bounce":false,"attract":{"enable":false,"rotateX":600,"rotateY":1200}}},"interactivity":{"detect_on":"window","events":{"onhover":{"enable":true,"mode":"bubble"},"onclick":{"enable":true,"mode":"push"},"resize":true},"modes":{"grab":{"distance":400,"line_linked":{"opacity":1}},"bubble":{"distance":400,"size":40,"duration":2,"opacity":8,"speed":3},"repulse":{"distance":200,"duration":0.4},"push":{"particles_nb":4},"remove":{"particles_nb":2}}},"retina_detect":true}
+      },
+      "images": [
+        {"src": "https://via.placeholder.com/150x175", "class": "lg-w-100px"},
+        {"src": "https://via.placeholder.com/325x180"},
+        {"src": "https://via.placeholder.com/626x426"}
+      ],
+      "headline": "Branding and design agency",
+      "subheadline": "Our long experience and design sagacity help us spot essential things while selecting a design that business owners often miss.",
+      "cta": {
+        "label": "Let's talk - Send a message",
+        "href": "#"
+      }
+    },
+    "creativeSection": {
+      "leftText": "creative",
+      "rightHeadline": "We create fantastic brand and identities."
+    },
+    "processSection": [
+      {
+        "step": "01",
+        "title": "Web design",
+        "desc": "We create compelling web designs which are the right fit for your target groups."
+      },
+      {
+        "step": "02",
+        "title": "Web development",
+        "desc": "We create compelling web designs which are the right fit for your target groups."
+      },
+      {
+        "step": "03",
+        "title": "eCommerce solutions",
+        "desc": "We create compelling web designs which are the right fit for your target groups."
+      }
+    ],
+    "projectsMenu": [
+      {"order": "01", "title": "cropo", "href": "simple.html", "img": "https://via.placeholder.com/430x430"},
+      {"order": "02", "title": "grino", "href": "demo-design-agency-single-project-simple.html", "img": "https://via.placeholder.com/430x430"},
+      {"order": "03", "title": "adidas", "href": "simple.html", "img": "https://via.placeholder.com/430x430"},
+      {"order": "04", "title": "squaredo", "href": "demo-design-agency-single-project-simple.html", "img": "https://via.placeholder.com/430x430"},
+      {"order": "05", "title": "curo", "href": "demo-design-agency-single-project-simple.html", "img": "https://via.placeholder.com/430x430"},
+      {"order": "06", "title": "okios", "href": "demo-design-agency-single-project-simple.html", "img": "https://via.placeholder.com/430x430"},
+      {"order": "07", "title": "supo", "href": "demo-design-agency-single-project-simple.html", "img": "https://via.placeholder.com/430x430"},
+      {"order": "08", "title": "overload", "href": "demo-design-agency-single-project-simple.html", "img": "https://via.placeholder.com/430x430"},
+      {"order": "09", "title": "Reebok", "href": "demo-design-agency-single-project-simple.html", "img": "https://via.placeholder.com/430x430"}
+    ],
+    "whyChooseSection": {
+      "headline": "Why choose our design agency?",
+      "rightText": "expertise",
+      "features": [
+        {"order": "01", "title": "Liberalistic", "desc": "We are excited for our work and how it positively impacts clients. With over 12 years of experience we have been constantly providing solutions."},
+        {"order": "02", "title": "Knowledge", "desc": "Our team consists of industry's brightest digital geeks and that we are proud of. We are a one team consisting of passionate professionals."},
+        {"order": "03", "title": "Technology", "desc": "We are committed to deliver unique digital media solutions from web design to eCommerce solutions for our clients by using our knowledge."}
+      ],
+      "cta": {
+        "label": "Let's make something great work together. Start a project",
+        "href": "contact.html"
+      }
+    },
+    "factsSection": {
+      "background": "lg-bg-black",
+      "particles": {
+        "id": "particles-style-02",
+        "options": {"particles":{"number":{"value":10,"density":{"enable":true,"value_area":1843.9238699953512}},"color":{"value":"#ff9857"},"shape":{"type":"circle","stroke":{"width":0,"color":"#000000"},"polygon":{"nb_sides":5},"image":{"src":"img/github.svg","width":100,"height":100}},"opacity":{"value":0,"random":false,"anim":{"enable":false,"speed":0.8932849335314796,"opacity_min":0.1,"sync":false}},"size":{"value":4.008530152163807,"random":true,"anim":{"enable":false,"speed":40,"size_min":0.1,"sync":false}},"line_linked":{"enable":false,"distance":2000,"color":"#ffffff","opacity":0.9620472365193137,"width":4.489553770423464},"move":{"enable":true,"speed":6,"direction":"none","random":false,"straight":false,"out_mode":"out","bounce":false,"attract":{"enable":false,"rotateX":600,"rotateY":1200}}},"interactivity":{"detect_on":"window","events":{"onhover":{"enable":true,"mode":"bubble"},"onclick":{"enable":true,"mode":"push"},"resize":true},"modes":{"grab":{"distance":400,"line_linked":{"opacity":1}},"bubble":{"distance":400,"size":40,"duration":2,"opacity":8,"speed":3},"repulse":{"distance":200,"duration":0.4},"push":{"particles_nb":4},"remove":{"particles_nb":2}}},"retina_detect":true}
+      },
+      "factsHeadline": "Interesting facts figure",
+      "factsImages": [
+        {"src": "https://via.placeholder.com/150x175"}
+      ],
+      "leftText": "We combine human empathy and intelligent data to provide the highest level of satisfaction.",
+      "leftCta": {
+        "label": "Let's talk now",
+        "href": "#"
+      },
+      "counters": [
+        {"desc": "Users on marketplaces we've created in 2023.", "value": 8500, "suffix": "+"},
+        {"desc": "Successfully finished projects with creativity.", "value": 660, "suffix": "+"},
+        {"desc": "Monthly visitors on our e-Commerce platform.", "value": 6834, "suffix": "+"},
+        {"desc": "Onboarding conversions growth increased.", "value": 300, "suffix": "%"}
+      ]
+    },
+    "testimonialsSection": {
+      "headline": "Hear from clients.",
+      "subtitle": "Around the globe",
+      "testimonials": [
+        {"author": "@ Herman miller", "text": "From the day one, Themezaa has delivered all possible outcomes as demanded. I must say that all the developers are dedicated."},
+        {"author": "@ Shoko mugikura", "text": "Being an educator, I always thrive for my own blog and so I found Themezaa as my saviour. They have superior quality of marketing services."},
+        {"author": "@ Matthew taylor", "text": "Worked closely with us and never failed to follow our business requirements. We must recommend these guys as they are passionate to deliver."},
+        {"author": "@ Leonel mooney", "text": "There are design companies and then there are user experience, design, consulting, interface design. Simply the great designs and best theme."},
+        {"author": "@ Herman miller", "text": "From the day one, Themezaa has delivered all possible outcomes as demanded. I must say that all the developers are dedicated."},
+        {"author": "@ Shoko mugikura", "text": "Being an educator, I always thrive for my own blog and so I found Themezaa as my saviour. They have superior quality of marketing services."}
+      ],
+      "reviewScore": 4.82,
+      "reviewLabel": "Clutch review"
+    },
+    "finalSection": {
+      "text": "design agency"
+    },
+    "scrollProgress": {
+      "label": "Scroll"
+    }
+  }
+}

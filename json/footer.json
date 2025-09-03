@@ -1,0 +1,24 @@
+{
+  "footerLogo": {
+    "src": "images/demo-design-agency-footer-logo-black.png",
+    "src2x": "images/demo-design-agency-footer-logo-black@2x.png",
+    "alt": "footer-logo",
+    "link": "demo-design-agency.html"
+  },
+  "studioText": "Crafto is a global design studio.",
+  "brandText": "We create design and brands that help companies grow.",
+  "footerLinks": [
+    { "label": "Agency", "href": "about.html" },
+    { "label": "Projects", "href": "work.html" },
+    { "label": "Expertise", "href": "expertise.html" },
+    { "label": "Contact", "href": "contact.html" }
+  ],
+  "socialLinks": [
+    { "label": "Facebook", "href": "https://www.facebook.com/", "target": "_blank" },
+    { "label": "Dribbble", "href": "http://www.dribbble.com", "target": "_blank" },
+    { "label": "Behance", "href": "http://www.behance.com/", "target": "_blank" },
+    { "label": "Linkedin", "href": "http://www.linkedin.com", "target": "_blank" }
+  ],
+  "locations": ["LDN", "NYC", "SYD", "DXB", "SGP", "AHM"],
+  "copyright": "© 2024 Crafto. The design agency"
+}

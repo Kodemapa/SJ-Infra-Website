@@ -1,0 +1,86 @@
+{
+  "title": "Crafto - The Multipurpose HTML5 Template",
+  "meta": {
+    "charset": "utf-8",
+    "http-equiv": "X-UA-Compatible",
+    "author": "ThemeZaa",
+    "viewport": "width=device-width,initial-scale=1.0",
+    "description": "Elevate your online presence with Crafto - a modern, versatile, multipurpose Bootstrap 5 responsive HTML5, SCSS template using highly creative 52+ ready demos."
+  },
+  "favicon": "images/favicon.png",
+  "apple_touch_icons": [
+    "images/apple-touch-icon-57x57.png",
+    "images/apple-touch-icon-72x72.png",
+    "images/apple-touch-icon-114x114.png"
+  ],
+  "stylesheets": [
+    "css/vendors.min.css",
+    "css/icon.min.css",
+    "css/style.css",
+    "css/responsive.css",
+    "demos/design-agency/design-agency.css"
+  ],
+  "header": {
+    "nav": {
+      "brand_logo": "images/demo-design-agency-logo-black.png",
+      "brand_logo_2x": "images/demo-design-agency-logo-black@2x.png",
+      "links": [
+        {"name": "Home", "href": "index.html"},
+        {"name": "Agency", "href": "about.html"},
+        {"name": "Work", "href": "work.html"},
+        {"name": "Expertise", "href": "expertise.html"},
+        {"name": "Contact", "href": "contact.html"}
+      ],
+      "cta": {
+        "text": "Get a quote",
+        "href": "contact.html"
+      }
+    }
+  },
+  "page_title": {
+    "main": "expertise",
+    "headline": "We pride ourselves by providing top-notch digital media services. Our life is totally depend on client.",
+    "image": "https://via.placeholder.com/325x180"
+  },
+  "digital_partner": {
+    "headline": "Digital partner"
+  },
+  "features": [
+    {"icon": "line-icon-Management", "title": "design", "subtitle": "Design research", "desc": "We are excited for our work and how it positively impacts clients."},
+    {"icon": "line-icon-Megaphone", "title": "strategy", "subtitle": "Brand strategy", "desc": "We are excited for our work and how it positively impacts clients."},
+    {"icon": "line-icon-Add-Bag", "title": "eCommerce", "subtitle": "eCommerce solutions", "desc": "We are excited for our work and how it positively impacts clients."},
+    {"icon": "line-icon-Add-Window", "title": "website", "subtitle": "Website development", "desc": "We are excited for our work and how it positively impacts clients."},
+    {"icon": "line-icon-Microphone-4", "title": "identity", "subtitle": "Visual identity", "desc": "We are excited for our work and how it positively impacts clients."},
+    {"icon": "line-icon-Address-Book2", "title": "content", "subtitle": "Content management", "desc": "We are excited for our work and how it positively impacts clients."}
+  ],
+  "process": {
+    "headline": "We craft indelible digital experience via best services.",
+    "cta": "Let's talk - Send a message",
+    "steps": [
+      {"title": "Research and strategy", "desc": "With over 12 years of experience we have been constantly providing excellent web solutions which is best in-class experience for our clients."},
+      {"title": "Create wireframe", "desc": "We pride ourselves by providing top-notch digital media services. Award winning design agency specialising in creative design."},
+      {"title": "Development and scale", "desc": "With over 12 years of experience we have been constantly providing excellent web solutions which is best in-class experience for our clients."},
+      {"title": "Launch and go-live", "desc": "We pride ourselves by providing top-notch digital media services. Award winning design agency specialising in creative design."}
+    ]
+  },
+  "footer": {
+    "logo": "images/demo-design-agency-footer-logo-black.png",
+    "logo_2x": "images/demo-design-agency-footer-logo-black@2x.png",
+    "about": "Crafto is a global design studio.",
+    "about2": "We create design and brands that help companies grow.",
+    "links": [
+      {"name": "Agency", "href": "about.html"},
+      {"name": "Projects", "href": "work.html"},
+      {"name": "Expertise", "href": "expertise.html"},
+      {"name": "Contact", "href": "contact.html"}
+    ],
+    "social": [
+      {"name": "Facebook", "href": "https://www.facebook.com/"},
+      {"name": "Dribbble", "href": "http://www.dribbble.com"},
+      {"name": "Behance", "href": "http://www.behance.com/"},
+      {"name": "Linkedin", "href": "http://www.linkedin.com"}
+    ],
+    "locations": ["LDN", "NYC", "SYD", "DXB", "SGP", "AHM"],
+    "copyright": "© 2024 Crafto. The design agency"
+  }
+}
