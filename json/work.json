@@ -40,17 +40,17 @@
   "page_title": {
     "main": "Work",
     "headline": "Our skilled developers and designers make sure to deliver tried-tested efficient, scalable, and robust designs.",
-    "image": "https://via.placeholder.com/325x180"
+  "image": "images/portfolio-page-title.jpg"
   },
   "portfolio": [
-    {"title": "Pixflow", "category": ["digital"], "img": "https://via.placeholder.com/750x750", "href": "simple.html"},
-    {"title": "Skoda", "category": ["web", "digital"], "img": "https://via.placeholder.com/750x365", "href": "simple.html"},
-    {"title": "Tailoring", "category": ["branding"], "img": "https://via.placeholder.com/750x750", "href": "simple.html"},
-    {"title": "Daimler", "category": ["digital"], "img": "https://via.placeholder.com/750x750", "href": "simple.html"},
-    {"title": "Potato", "category": ["web", "branding"], "img": "https://via.placeholder.com/750x375", "href": "simple.html"},
-    {"title": "Harddot", "category": ["web", "branding"], "img": "https://via.placeholder.com/750x375", "href": "simple.html"},
-    {"title": "Cortifiel", "category": ["web", "branding"], "img": "https://via.placeholder.com/750x750", "href": "simple.html"},
-    {"title": "Violator", "category": ["web", "branding"], "img": "https://via.placeholder.com/750x750", "href": "simple.html"}
+    {"title": "Pixflow", "category": ["digital"], "img": "", "href": "simple.html"},
+    {"title": "Skoda", "category": ["web", "digital"], "img": "", "href": "simple.html"},
+    {"title": "Tailoring", "category": ["branding"], "img": "", "href": "simple.html"},
+    {"title": "Daimler", "category": ["digital"], "img": "", "href": "simple.html"},
+    {"title": "Potato", "category": ["web", "branding"], "img": "", "href": "simple.html"},
+    {"title": "Harddot", "category": ["web", "branding"], "img": "", "href": "simple.html"},
+    {"title": "Cortifiel", "category": ["web", "branding"], "img": "", "href": "simple.html"},
+    {"title": "Violator", "category": ["web", "branding"], "img": "", "href": "simple.html"}
   ],
   "footer": {
     "logo": "images/demo-design-agency-footer-logo-black.png",

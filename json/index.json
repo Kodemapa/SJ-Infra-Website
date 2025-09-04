@@ -1,5 +1,12 @@
 {
   "mainContent": {
+    "uiText": {
+      "title": "Crafto - The Multipurpose HTML5 Template",
+      "loading": "Loading...",
+      "error": "An error occurred.",
+      "ctaText": "Start a project",
+      "scroll": "Scroll"
+    },
     "heroSection": {
       "backgroundImage": "images/demo-design-agency-vertical-line-bg.svg",
       "particles": {

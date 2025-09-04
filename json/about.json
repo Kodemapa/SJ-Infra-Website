@@ -40,8 +40,12 @@
   "page_title": {
     "main": "About",
     "headline": "We are committed to deliver unique digital media solutions from design to eCommerce solutions for our clients.",
-    "image": "https://via.placeholder.com/325x180"
+    "image": "images/banner-01.jpg"
   },
+  "page_subtitle": "We are committed to deliver unique digital media solutions from design to eCommerce solutions for our clients.",
+  "team_headline": "Highly talented world-class designers and visualiser.",
+  "secondary_paragraph_1": "We are excited for our work and how it positively impacts clients. With over 12 years of experience we have been constantly providing excellent web solutions is best in-class experience.",
+  "secondary_paragraph_2": "We strive to develop real-world web solutions that are ideal for small to large projects with bespoke project requirements. We create compelling web designs, which are the right-fit for your target.",
   "trusted_agency": {
     "headline": "Trusted agency"
   },
@@ -50,9 +54,9 @@
     {"number": "02", "title": "We are rational together.", "desc": "With over 12 years of experience we have been constantly providing web solutions which is best experience."}
   ],
   "counters": [
-    {"desc": "Successfully finished projects with creativity.", "value": 660, "suffix": "+"},
-    {"desc": "Users on marketplaces we've created in 2023.", "value": 8500, "suffix": "+"},
-    {"desc": "Monthly visitors on our e-Commerce platform.", "value": 6834, "suffix": "+"}
+    {"desc": "Successfully finished projects with creativity.", "value": 660, "suffix": "+", "class": "ls-minus-2px"},
+    {"desc": "Users on marketplaces we've created in 2023.", "value": 8500, "suffix": "+", "class": "ls-minus-3px"},
+    {"desc": "Monthly visitors on our e-Commerce platform.", "value": 6834, "suffix": "+", "class": "ls-minus-3px"}
   ],
   "talent_section": {
     "headline": "Highly talented world-class designers and visualiser.",
@@ -60,9 +64,9 @@
     "desc2": "We strive to develop real-world web solutions that are ideal for small to large projects with bespoke project requirements. We create compelling web designs, which are the right-fit for your target."
   },
   "team": [
-    {"name": "Jeremy dupont", "role": "Designer", "img": "https://via.placeholder.com/600x740", "social": [{"platform": "linkedin", "url": "https://www.instagram.com/"}]},
-    {"name": "Jessica dover", "role": "Director", "img": "https://via.placeholder.com/600x740", "social": [{"platform": "twitter", "url": "https://www.twitter.com/"}]},
-    {"name": "Matthew taylor", "role": "Manager", "img": "https://via.placeholder.com/600x740", "social": [{"platform": "facebook", "url": "https://www.facebook.com/"}]}
+    {"name": "Jeremy dupont", "role": "Designer", "img": "images/team1.jpg", "colClass": "md-mb-30px", "dataBottomTop": "transform: translateY(-40px)", "dataTopBottom": "transform: translateY(40px)", "social": {"link": "https://www.instagram.com/", "icon": "fa-brands fa-linkedin-in icon-small"}},
+    {"name": "Jessica dover", "role": "Director", "img": "images/team2.jpg", "colClass": "md-mb-30px mt-2 lg-mt-0", "dataBottomTop": "transform: translateY(40px)", "dataTopBottom": "transform: translateY(-40px)", "social": {"link": "https://www.twitter.com/", "icon": "fa-brands fa-twitter icon-small"}},
+    {"name": "Matthew taylor", "role": "Manager", "img": "images/team3.jpg", "colClass": "", "dataBottomTop": "transform: translateY(-40px)", "dataTopBottom": "transform: translateY(40px)", "social": {"link": "https://www.facebook.com/", "icon": "fa-brands fa-facebook-f icon-small"}}
   ],
   "clients": [
     {"img": "images/logo-pingdom-dark-gray.svg"},
